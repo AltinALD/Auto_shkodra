@@ -1,13 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" role="img" aria-label="JOY RENT A CAR">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" role="img" aria-label="7Drive">
   <defs>
-    <linearGradient id="joyGold" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f0d78c"/>
-      <stop offset="50%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#8b5cf6"/>
+    <linearGradient id="sevenRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4d4d"/>
+      <stop offset="50%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
     </linearGradient>
   </defs>
-  <rect width="200" height="48" rx="10" fill="rgba(5,5,5,0.72)"/>
-  <text x="14" y="32" font-family="Georgia, serif" font-size="26" font-weight="700" fill="url(#joyGold)">JOY</text>
-  <text x="72" y="22" font-family="Arial, sans-serif" font-size="8" font-weight="600" fill="#ffffff" letter-spacing="2.5">RENT A</text>
-  <text x="72" y="36" font-family="Arial, sans-serif" font-size="8" font-weight="600" fill="#d4af37" letter-spacing="2.5">CAR</text>
+  <rect width="200" height="48" rx="10" fill="rgba(5,5,5,0.82)"/>
+  <text x="12" y="33" font-family="Arial Black, Arial, sans-serif" font-size="28" font-weight="900" fill="url(#sevenRed)">7</text>
+  <text x="38" y="33" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Drive</text>
 </svg>
