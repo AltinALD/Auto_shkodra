@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="7Drive Tirana - Makina me qera nga ekonomike te luksoze 24/7. CAR WASH Larje Profesionale.">
-  <title>7Drive | Car Rental Tirana - @7_auto_rental_tirana_</title>
+  <meta name="description" content="Rental Vata - Makina me qera. Delivery Tirane, Durres & Airport 24/7.">
+  <title>Rental Vata | Makina me Qera - @rental_vata</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
 /* ============================================
-   7Drive Tirana - Premium Stylesheet
+   Rental Vata - Premium Stylesheet
    ============================================ */
 
 /* --- CSS Variables (Dark / Light) --- */
@@ -176,7 +176,12 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   display: flex; align-items: center; justify-content: space-between;
   height: 100%; width: var(--container); margin-inline: auto;
 }
-.logo { display: flex; flex-direction: column; line-height: 1.1; }
+.logo { display: flex; align-items: center; gap: 0.75rem; line-height: 1.1; }
+.logo-img {
+  width: 44px; height: 44px; border-radius: 50%;
+  object-fit: cover; border: 2px solid rgba(239, 68, 68, 0.4);
+}
+.logo-text { display: flex; flex-direction: column; }
 .logo-joy {
   font-family: var(--font-display);
   font-size: 1.5rem;
@@ -360,12 +365,14 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   position: absolute;
   bottom: 0.65rem;
   left: 0.65rem;
-  height: 30px;
-  width: auto;
-  max-width: 45%;
+  height: 36px;
+  width: 36px;
+  border-radius: 50%;
+  object-fit: cover;
   z-index: 2;
   pointer-events: none;
   filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.85));
+  border: 1px solid rgba(255, 255, 255, 0.15);
 }
 .car-badge {
   position: absolute; top: 1rem; right: 1rem;
@@ -533,11 +540,14 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   position: absolute;
   bottom: 0.5rem;
   left: 0.5rem;
-  height: 22px;
-  width: auto;
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  object-fit: cover;
   z-index: 2;
   pointer-events: none;
   filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.8));
+  border: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 /* --- Footer --- */
@@ -831,7 +841,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   <!-- Page Loader -->
   <div id="page-loader" class="page-loader" aria-hidden="true">
     <div class="loader-inner">
-      <div class="loader-logo">7</div>
+      <div class="loader-logo">RV</div>
       <div class="loader-bar"><div class="loader-progress"></div></div>
     </div>
   </div>
@@ -840,8 +850,11 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   <header class="navbar" id="navbar">
     <nav class="nav-container">
       <a href="#hero" class="logo">
-        <span class="logo-joy">7Drive</span>
-        <span class="logo-sub">CAR RENTAL TIRANA</span>
+        <img src="images/logo.png" alt="Rental Vata" class="logo-img" width="44" height="44">
+        <span class="logo-text">
+          <span class="logo-joy">RENTAL VATA</span>
+          <span class="logo-sub">MAKINA ME QERA</span>
+        </span>
       </a>
       <ul class="nav-links" id="nav-links">
         <li><a href="#fleet">Fleet</a></li>
@@ -871,13 +884,14 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
     <div class="hero-glow hero-glow-1"></div>
     <div class="hero-glow hero-glow-2"></div>
     <div class="hero-content container">
-      <div class="hero-badge reveal">@7_auto_rental_tirana_</div>
-      <h1 class="hero-title reveal">7Drive</h1>
-      <p class="hero-subtitle reveal">Makina me qera nga ekonomike te luksoze 24/7</p>
-      <p class="hero-subtitle reveal" style="font-size:0.95rem;margin-top:-0.5rem;">CAR WASH - Larje Profesionale</p>
+      <div class="hero-badge reveal">@rental_vata</div>
+      <h1 class="hero-title reveal">Makina me Qera</h1>
+      <p class="hero-subtitle reveal">Delivery Tirane &bull; Durres &bull; Airport 24/7</p>
       <p class="hero-contact reveal">
-        Rezervo tani:
-        <a href="tel:+355698357378">069 835 7378</a>
+        Rezervo:
+        <a href="tel:+355697676240">069 767 6240</a>
+        <span class="hero-contact-sep">/</span>
+        <a href="tel:+355685060002">068 506 0002</a>
       </p>
       <div class="hero-cta reveal">
         <a href="#booking" class="btn btn-primary btn-glow">Book Now</a>
@@ -889,11 +903,11 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
           <span class="stat-label">Fleet Vehicles</span>
         </div>
         <div class="stat-item">
-          <span class="stat-number" data-target="48900">0</span>
+          <span class="stat-number" data-target="45300">0</span>
           <span class="stat-label">Instagram Followers</span>
         </div>
         <div class="stat-item">
-          <span class="stat-number" data-target="101">0</span>
+          <span class="stat-number" data-target="33">0</span>
           <span class="stat-label">IG Posts</span>
         </div>
         <div class="stat-item live-counter">
@@ -911,7 +925,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
       <div class="section-header reveal">
         <span class="section-tag">Our Fleet</span>
         <h2>Our Vehicles</h2>
-        <p>From economy to luxury - reliable fleet at honest daily rates in Tirana.</p>
+        <p>From economy to luxury - delivery across Tirane, Durres & Airport.</p>
       </div>
       <div class="filter-bar reveal" id="filter-bar">
         <button class="filter-btn active" data-filter="all">All</button>
@@ -929,15 +943,15 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
     <div class="container">
       <div class="section-header reveal">
         <span class="section-tag">Instagram Live</span>
-        <h2>7Drive on Instagram</h2>
-        <p>Live feed preview — click the screen to open @7_auto_rental_tirana_</p>
+        <h2>Rental Vata on Instagram</h2>
+        <p>Live feed preview — click the screen to open @rental_vata</p>
       </div>
-      <a href="https://www.instagram.com/7_auto_rental_tirana_/" target="_blank" rel="noopener" class="ig-tv-frame reveal" aria-label="Open 7Drive Instagram profile">
+      <a href="https://www.instagram.com/rental_vata/" target="_blank" rel="noopener" class="ig-tv-frame reveal" aria-label="Open Rental Vata Instagram profile">
         <div class="ig-tv-bezel">
           <div class="ig-tv-topbar">
             <span class="ig-tv-live">Live</span>
-            <span class="ig-tv-handle">@7_auto_rental_tirana_</span>
-            <span class="ig-tv-followers">48.9K followers</span>
+            <span class="ig-tv-handle">@rental_vata</span>
+            <span class="ig-tv-followers">45.3K followers</span>
           </div>
           <div class="ig-tv-screen">
             <div class="ig-tv-track" id="ig-live-feed"></div>
@@ -959,7 +973,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
         <div class="booking-info">
           <span class="section-tag">Reserve</span>
           <h2>Book Your Ride</h2>
-          <p>Fast, seamless booking with airport pickup and 24/7 support.</p>
+          <p>Fast booking with delivery in Tirane, Durres or Airport - 24/7.</p>
           <div class="booking-summary glass-inner" id="booking-summary">
             <h4>Booking Summary</h4>
             <p class="summary-empty">Fill in the form to see your summary.</p>
@@ -969,11 +983,11 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
           <div class="form-row">
             <div class="form-group">
               <label for="pickup-location">Pickup Location</label>
-              <input type="text" id="pickup-location" name="pickupLocation" value="Rruga Gani Toptani Perball Burger Ija, Tirana" required>
+              <input type="text" id="pickup-location" name="pickupLocation" value="Tirane, Albania" required>
             </div>
             <div class="form-group">
               <label for="return-location">Return Location</label>
-              <input type="text" id="return-location" name="returnLocation" value="Rruga Gani Toptani Perball Burger Ija, Tirana" required>
+              <input type="text" id="return-location" name="returnLocation" value="Tirane, Albania" required>
             </div>
           </div>
           <div class="form-row">
@@ -999,7 +1013,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
             </div>
             <div class="form-group">
               <label for="phone">Phone Number</label>
-              <input type="tel" id="phone" name="phone" placeholder="069 835 7378" required>
+              <input type="tel" id="phone" name="phone" placeholder="069 767 6240" required>
             </div>
           </div>
           <div class="form-group">
@@ -1017,34 +1031,34 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
     <div class="container">
       <div class="section-header reveal">
         <span class="section-tag">Excellence</span>
-        <h2>Why Choose 7Drive</h2>
-        <p>Makina me qera & larje profesionale - gjithcka ne nje vend.</p>
+        <h2>Why Choose Rental Vata</h2>
+        <p>Delivery ne Tirane, Durres dhe Aeroport - 24/7.</p>
       </div>
       <div class="features-grid">
         <article class="feature-card glass-card reveal">
+          <div class="feature-icon"><i class="fas fa-truck"></i></div>
+          <h3>Delivery 24/7</h3>
+          <p>Dergese makine ne Tirane, Durres dhe Aeroport - kurdo qe te duhet.</p>
+        </article>
+        <article class="feature-card glass-card reveal">
+          <div class="feature-icon"><i class="fas fa-plane-arrival"></i></div>
+          <h3>Airport Pickup</h3>
+          <p>Makina gati ne aeroportin e Tiranes kur mberrin.</p>
+        </article>
+        <article class="feature-card glass-card reveal">
           <div class="feature-icon"><i class="fas fa-car"></i></div>
-          <h3>Economy to Luxury</h3>
-          <p>Makina me qera nga ekonomike te luksoze - per cdo udhetim dhe buxhet.</p>
-        </article>
-        <article class="feature-card glass-card reveal">
-          <div class="feature-icon"><i class="fas fa-headset"></i></div>
-          <h3>24/7 Support</h3>
-          <p>Disponueshem gjithmone - rezervim, ndihme dhe kthim makine.</p>
-        </article>
-        <article class="feature-card glass-card reveal">
-          <div class="feature-icon"><i class="fas fa-spray-can-sparkles"></i></div>
-          <h3>CAR WASH</h3>
-          <p>Larje Profesionale - makina e pastert dhe e shkelqyer per klientet tane.</p>
+          <h3>Wide Fleet</h3>
+          <p>Nga ekonomike te luksoze - makina per cdo nevoje dhe buxhet.</p>
         </article>
         <article class="feature-card glass-card reveal">
           <div class="feature-icon"><i class="fas fa-map-marker-alt"></i></div>
-          <h3>Tirana Location</h3>
-          <p>Rruga Gani Toptani Perball Burger Ija - lehte per tu gjetur ne Tirane.</p>
+          <h3>Tirane & Durres</h3>
+          <p>Sherbim ne dy qytetet kryesore te Shqiperise.</p>
         </article>
         <article class="feature-card glass-card reveal">
           <div class="feature-icon"><i class="fas fa-bolt"></i></div>
           <h3>Fast Booking</h3>
-          <p>Rezervo ne minuta - online, telefon ose WhatsApp.</p>
+          <p>Rezervo me DM, telefon ose WhatsApp - pergjigje e shpejte.</p>
         </article>
       </div>
     </div>
@@ -1072,7 +1086,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   <section class="section gallery" id="gallery">
     <div class="container">
       <div class="section-header reveal">
-        <a href="https://www.instagram.com/7_auto_rental_tirana_/" target="_blank" rel="noopener" class="section-tag section-tag-link">@7_auto_rental_tirana_</a>
+        <a href="https://www.instagram.com/rental_vata/" target="_blank" rel="noopener" class="section-tag section-tag-link">@rental_vata</a>
         <h2>Our Gallery</h2>
       </div>
       <div class="gallery-grid" id="gallery-grid"></div>
@@ -1086,20 +1100,24 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="#hero" class="logo">
-            <span class="logo-joy">7Drive</span>
-            <span class="logo-sub">CAR RENTAL TIRANA</span>
+            <img src="images/logo.png" alt="Rental Vata" class="logo-img" width="44" height="44">
+            <span class="logo-text">
+              <span class="logo-joy">RENTAL VATA</span>
+              <span class="logo-sub">MAKINA ME QERA</span>
+            </span>
           </a>
-          <p>7Drive - Makina me qera nga ekonomike te luksoze 24/7. CAR WASH Larje Profesionale.</p>
+          <p>Makina me qera - Delivery Tirane, Durres & Airport 24/7.</p>
           <div class="social-links">
-            <a href="https://www.instagram.com/7_auto_rental_tirana_/" target="_blank" rel="noopener" aria-label="Instagram @7_auto_rental_tirana_"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.instagram.com/rental_vata/" target="_blank" rel="noopener" aria-label="Instagram @rental_vata"><i class="fab fa-instagram"></i></a>
           </div>
         </div>
         <div class="footer-contact">
           <h4>Contact</h4>
-          <p><i class="fas fa-map-marker-alt"></i> <a href="https://maps.google.com/?q=Rruga+Gani+Toptani+Perball+Burger+Ija+Tirana" target="_blank" rel="noopener">Rruga Gani Toptani Perball Burger Ija, Tirana</a></p>
-          <p><i class="fas fa-phone"></i> <a href="tel:+355698357378">069 835 7378</a></p>
-          <p><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/7_auto_rental_tirana_/" target="_blank" rel="noopener">@7_auto_rental_tirana_</a></p>
-          <p><i class="fas fa-users"></i> 48.9k Instagram followers</p>
+          <p><i class="fas fa-map-marker-alt"></i> Tirane &bull; Durres &bull; Airport</p>
+          <p><i class="fas fa-phone"></i> <a href="tel:+355697676240">069 767 6240</a></p>
+          <p><i class="fas fa-phone"></i> <a href="tel:+355685060002">068 506 0002</a></p>
+          <p><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/rental_vata/" target="_blank" rel="noopener">@rental_vata</a></p>
+          <p><i class="fas fa-users"></i> 45.3k Instagram followers</p>
         </div>
         <div class="footer-links">
           <h4>Quick Links</h4>
@@ -1113,7 +1131,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 7Drive Tirana. All rights reserved.</p>
+        <p>&copy; 2026 Rental Vata. All rights reserved.</p>
       </div>
     </div>
   </footer>
@@ -1140,7 +1158,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
         </div>
         <div class="form-group">
           <label>Phone</label>
-          <input type="tel" id="modal-phone" placeholder="069 835 7378" required>
+          <input type="tel" id="modal-phone" placeholder="069 767 6240" required>
         </div>
         <button type="submit" class="btn btn-primary btn-glow btn-full">Confirm Booking</button>
       </form>
@@ -1152,25 +1170,25 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
     <div class="success-content glass-card">
       <div class="success-icon"><i class="fas fa-check"></i></div>
       <h3>Booking Confirmed!</h3>
-      <p id="success-message">Thank you for choosing 7Drive.</p>
+      <p id="success-message">Thank you for choosing Rental Vata.</p>
       <button class="btn btn-primary" id="success-close">Done</button>
     </div>
   </div>
 
   <!-- WhatsApp Float -->
-  <a href="https://wa.me/355698357378" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp 069 835 7378">
+  <a href="https://wa.me/355697676240" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp 069 767 6240">
     <i class="fab fa-whatsapp"></i>
   </a>
 
   <script>
 /**
- * 7Drive Tirana - Main JavaScript
+ * Rental Vata - Main JavaScript
  * Premium car rental website functionality
  */
 
 /* --- Brand logo on fleet photos --- */
-const BRAND_LOGO = 'assets/images/logo.svg';
-const IG_PROFILE = 'https://www.instagram.com/7_auto_rental_tirana_/';
+const BRAND_LOGO = 'images/logo.png';
+const IG_PROFILE = 'https://www.instagram.com/rental_vata/';
 
 /** Wikimedia Commons — real photos matched to each model */
 function wikiCarImage(fileName) {
@@ -1373,14 +1391,14 @@ function initNavbar() {
 function initTheme() {
   const toggle = document.getElementById('theme-toggle');
   const html = document.documentElement;
-  const saved = localStorage.getItem('7drive-theme') || 'dark';
+  const saved = localStorage.getItem('rental-vata-theme') || 'dark';
   html.setAttribute('data-theme', saved);
   updateThemeIcon(saved);
 
   toggle?.addEventListener('click', () => {
     const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     html.setAttribute('data-theme', next);
-    localStorage.setItem('7drive-theme', next);
+    localStorage.setItem('rental-vata-theme', next);
     updateThemeIcon(next);
   });
 }
@@ -1419,7 +1437,7 @@ function renderCars(cars) {
     <article class="car-card ${car.available ? '' : 'unavailable'}" style="animation-delay:${i * 0.08}s" data-id="${car.id}">
       <div class="car-image-wrap">
         <img class="car-photo" src="${car.image}" alt="${car.name}" loading="lazy">
-        <img class="car-card-logo" src="${BRAND_LOGO}" alt="" width="120" height="29">
+        <img class="car-card-logo" src="${BRAND_LOGO}" alt="" width="36" height="36">
         <span class="car-badge ${car.available ? 'available' : 'unavailable'}">
           ${car.available ? 'Available' : 'Booked'}
         </span>
@@ -1499,8 +1517,8 @@ function initBookingForm() {
       `Your ${car?.name || 'vehicle'} is reserved for ${days} day(s). We'll contact you shortly at ${form.email.value}.`
     );
     form.reset();
-    document.getElementById('pickup-location').value = 'Rruga Gani Toptani Perball Burger Ija, Tirana';
-    document.getElementById('return-location').value = 'Rruga Gani Toptani Perball Burger Ija, Tirana';
+    document.getElementById('pickup-location').value = 'Tirane, Albania';
+    document.getElementById('return-location').value = 'Tirane, Albania';
     updateBookingSummary();
   });
 }
@@ -1726,7 +1744,7 @@ function initGallery() {
   grid.innerHTML = CARS_DATA.map((car) => `
     <a class="gallery-item" href="${IG_PROFILE}" target="_blank" rel="noopener" aria-label="View ${car.name} on Instagram">
       <img src="${car.image.replace('width=800', 'width=600')}" alt="${car.name}" loading="lazy">
-      <img class="gallery-logo" src="${BRAND_LOGO}" alt="" width="90" height="22">
+      <img class="gallery-logo" src="${BRAND_LOGO}" alt="" width="28" height="28">
       <div class="gallery-overlay"><i class="fab fa-instagram"></i></div>
     </a>
   `).join('');
