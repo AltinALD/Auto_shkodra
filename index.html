@@ -3,32 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Rental Vata - Makina me qera. Delivery Tirane, Durres & Airport 24/7.">
-  <title>Rental Vata | Makina me Qera - @rental_vata</title>
+  <meta name="description" content="AUTO SHKODRA - Import automjetesh nga Gjermania dhe Korea Jugut. Blerje, Import, Inspektim, Garanci.">
+  <title>AUTO SHKODRA | Import Automjetesh - @auto_shkodra_</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
 /* ============================================
-   Rental Vata - Premium Stylesheet
+   AUTO SHKODRA - Luxury Import Dealership
    ============================================ */
 
 /* --- CSS Variables (Dark / Light) --- */
 :root {
   --bg-primary: #050505;
-  --bg-secondary: #0a0a0d;
+  --bg-secondary: #0a0a08;
   --bg-card: rgba(255, 255, 255, 0.04);
   --text-primary: #ffffff;
   --text-secondary: rgba(255, 255, 255, 0.65);
   --text-muted: rgba(255, 255, 255, 0.45);
-  --gold: #ef4444;
-  --gold-light: #f87171;
-  --purple: #b91c1c;
-  --purple-dark: #7f1d1d;
-  --accent-gradient: linear-gradient(135deg, #ff4d4d 0%, #dc2626 45%, #7f1d1d 100%);
-  --glow-gold: 0 0 40px rgba(239, 68, 68, 0.5);
-  --glow-purple: 0 0 60px rgba(127, 29, 29, 0.35);
+  --gold: #d4af37;
+  --gold-light: #f0d78c;
+  --purple: #b8860b;
+  --purple-dark: #8b6914;
+  --accent-gradient: linear-gradient(135deg, #f0d78c 0%, #d4af37 45%, #8b6914 100%);
+  --glow-gold: 0 0 40px rgba(212, 175, 55, 0.45);
+  --glow-purple: 0 0 60px rgba(139, 105, 20, 0.3);
   --glass-bg: rgba(255, 255, 255, 0.05);
   --glass-border: rgba(255, 255, 255, 0.1);
   --radius-sm: 8px;
@@ -141,7 +141,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   color: var(--text-primary);
 }
 .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
-.btn-glow { box-shadow: 0 4px 24px rgba(239, 68, 68, 0.35); }
+.btn-glow { box-shadow: 0 4px 24px rgba(212, 175, 55, 0.35); }
 .btn-sm { padding: 0.6rem 1.25rem; font-size: 0.8rem; }
 .btn-full { width: 100%; }
 
@@ -179,7 +179,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
 .logo { display: flex; align-items: center; gap: 0.75rem; line-height: 1.1; }
 .logo-img {
   width: 44px; height: 44px; border-radius: 50%;
-  object-fit: cover; border: 2px solid rgba(239, 68, 68, 0.4);
+  object-fit: cover; border: 2px solid rgba(212, 175, 55, 0.45);
 }
 .logo-text { display: flex; flex-direction: column; }
 .logo-joy {
@@ -234,22 +234,28 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
 }
 .hero-bg {
   position: absolute; inset: 0;
-  background: url('https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1920&q=80') center/cover no-repeat;
+  background: url('https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=1920&q=80') center/cover no-repeat;
   transform: scale(1.05);
   animation: heroZoom 20s ease infinite alternate;
 }
 .hero-overlay {
   position: absolute; inset: 0;
   background: linear-gradient(180deg,
-    rgba(20,0,0,0.55) 0%,
-    rgba(8,8,10,0.9) 55%,
+    rgba(10,8,0,0.5) 0%,
+    rgba(5,5,3,0.92) 55%,
     var(--bg-primary) 100%);
 }
 .hero-glow {
   position: absolute; border-radius: 50%; filter: blur(100px); pointer-events: none;
 }
-.hero-glow-1 { width: 420px; height: 420px; top: 8%; right: -10%; background: #dc2626; opacity: 0.28; }
-.hero-glow-2 { width: 340px; height: 340px; bottom: 18%; left: -6%; background: #7f1d1d; opacity: 0.24; }
+.hero-glow-1 { width: 420px; height: 420px; top: 8%; right: -10%; background: #d4af37; opacity: 0.22; }
+.hero-glow-2 { width: 340px; height: 340px; bottom: 18%; left: -6%; background: #8b6914; opacity: 0.2; }
+.hero-services {
+  display: flex; gap: 0.5rem 1.25rem; justify-content: center; flex-wrap: wrap;
+  font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--gold-light); margin-bottom: 1.25rem;
+}
+.hero-services span { opacity: 0.85; }
 .hero-content { position: relative; z-index: 2; text-align: center; }
 .hero-badge {
   display: inline-block;
@@ -329,7 +335,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
 }
 .filter-btn:hover, .filter-btn.active {
   background: var(--accent-gradient);
-  color: #000; border-color: transparent;
+  color: #0a0a0a; border-color: transparent;
 }
 
 /* --- Car Cards --- */
@@ -382,7 +388,18 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   text-transform: uppercase;
 }
 .car-badge.available { background: rgba(34, 197, 94, 0.2); color: #4ade80; border: 1px solid rgba(34,197,94,0.4); }
-.car-badge.unavailable { background: rgba(239, 68, 68, 0.2); color: #f87171; border: 1px solid rgba(239,68,68,0.4); }
+.car-badge.unavailable { background: rgba(212, 175, 55, 0.15); color: var(--gold-light); border: 1px solid rgba(212,175,55,0.35); }
+.car-origin {
+  position: absolute; top: 1rem; left: 1rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 99px;
+  font-size: 0.65rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.05em;
+  background: rgba(0,0,0,0.65);
+  color: var(--gold-light);
+  border: 1px solid rgba(212,175,55,0.35);
+  backdrop-filter: blur(8px);
+}
 .car-body { padding: 1.25rem; }
 .car-name { font-size: 1.35rem; margin-bottom: 0.75rem; }
 .car-specs {
@@ -396,7 +413,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   padding-top: 1rem;
   border-top: 1px solid var(--glass-border);
 }
-.car-price { font-family: var(--font-display); font-size: 1.5rem; }
+.car-price { font-family: var(--font-display); font-size: 1.65rem; color: var(--gold-light); }
 .car-price small { font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-body); }
 .car-card .btn { padding: 0.65rem 1.25rem; font-size: 0.8rem; }
 
@@ -508,11 +525,86 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
 }
 .slider-dot.active { background: var(--gold); width: 24px; border-radius: 99px; }
 
+/* --- Featured Gallery Strip --- */
+.featured-gallery {
+  padding: 0 0 4rem;
+  background: var(--bg-primary);
+  margin-top: -2rem;
+  position: relative; z-index: 3;
+}
+.featured-gallery-header {
+  display: flex; align-items: center; justify-content: space-between;
+  width: var(--container); margin: 0 auto 1.25rem;
+  padding: 0 4vw;
+}
+.featured-gallery-header h2 {
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  font-family: var(--font-display);
+}
+.featured-track-wrap {
+  overflow-x: auto; overflow-y: hidden;
+  scrollbar-width: none; -ms-overflow-style: none;
+  padding: 0.5rem 4vw 1rem;
+}
+.featured-track-wrap::-webkit-scrollbar { display: none; }
+.featured-track {
+  display: flex; gap: 0.75rem;
+  width: max-content;
+}
+.featured-card {
+  position: relative; flex: 0 0 clamp(220px, 42vw, 320px);
+  aspect-ratio: 4/5; border-radius: var(--radius-md);
+  overflow: hidden; cursor: pointer;
+  border: 1px solid rgba(212,175,55,0.2);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.featured-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--glow-gold);
+}
+.featured-card img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.featured-card:hover img { transform: scale(1.06); }
+.featured-card-info {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 35%, rgba(0,0,0,0.92) 100%);
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 1rem;
+}
+.featured-card-info h3 { font-size: 1rem; margin-bottom: 0.25rem; }
+.featured-card-info .featured-price {
+  font-family: var(--font-display);
+  font-size: 1.35rem; color: var(--gold-light);
+}
+.featured-card-info .featured-meta {
+  font-size: 0.7rem; color: var(--text-muted); margin-top: 0.15rem;
+}
+
 /* --- Gallery (Instagram style) --- */
+.gallery { background: var(--bg-secondary); }
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 4px;
+  gap: 6px;
+}
+.gallery-item.featured {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+.gallery-item .gallery-caption {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  padding: 1rem 0.75rem 0.65rem;
+  background: linear-gradient(transparent, rgba(0,0,0,0.88));
+  z-index: 2;
+}
+.gallery-caption strong {
+  display: block; font-size: 0.85rem; margin-bottom: 0.15rem;
+}
+.gallery-caption span {
+  font-family: var(--font-display);
+  font-size: 1.1rem; color: var(--gold-light);
 }
 .gallery-item {
   position: relative; aspect-ratio: 1;
@@ -524,7 +616,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
 }
 .gallery-item::after {
   content: ''; position: absolute; inset: 0;
-  background: linear-gradient(45deg, rgba(212,175,55,0.3), rgba(139,92,246,0.3));
+  background: linear-gradient(45deg, rgba(212,175,55,0.25), rgba(139,105,20,0.2));
   opacity: 0; transition: opacity var(--transition);
 }
 .gallery-item:hover img { transform: scale(1.1); filter: brightness(0.7); }
@@ -579,7 +671,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
 }
 .social-links a:hover {
   background: var(--accent-gradient);
-  color: #000; border-color: transparent;
+  color: #0a0a0a; border-color: transparent;
   transform: translateY(-3px);
 }
 .footer-contact h4, .footer-links h4 {
@@ -727,6 +819,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   .nav-actions .btn-sm { display: none; }
   .form-row { grid-template-columns: 1fr; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-item.featured { grid-column: span 1; grid-row: span 1; }
   .footer-grid { grid-template-columns: 1fr; }
   .hero-stats { gap: 1.5rem; }
 }
@@ -841,7 +934,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   <!-- Page Loader -->
   <div id="page-loader" class="page-loader" aria-hidden="true">
     <div class="loader-inner">
-      <div class="loader-logo">RV</div>
+      <div class="loader-logo">AS</div>
       <div class="loader-bar"><div class="loader-progress"></div></div>
     </div>
   </div>
@@ -850,26 +943,26 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   <header class="navbar" id="navbar">
     <nav class="nav-container">
       <a href="#hero" class="logo">
-        <img src="images/logo.png" alt="Rental Vata" class="logo-img" width="44" height="44">
+        <img src="images/logo.png" alt="AUTO SHKODRA" class="logo-img" width="44" height="44">
         <span class="logo-text">
-          <span class="logo-joy">RENTAL VATA</span>
-          <span class="logo-sub">MAKINA ME QERA</span>
+          <span class="logo-joy">AUTO SHKODRA</span>
+          <span class="logo-sub">IMPORT AUTOMJETESH</span>
         </span>
       </a>
       <ul class="nav-links" id="nav-links">
-        <li><a href="#fleet">Fleet</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#fleet">Inventory</a></li>
         <li><a href="#ig-live">Live IG</a></li>
-        <li><a href="#booking">Book</a></li>
+        <li><a href="#booking">Inquire</a></li>
         <li><a href="#why-us">Why Us</a></li>
         <li><a href="#testimonials">Reviews</a></li>
-        <li><a href="#gallery">Gallery</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <div class="nav-actions">
         <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
           <i class="fas fa-moon"></i>
         </button>
-        <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+        <a href="#booking" class="btn btn-primary btn-sm">Inquire Now</a>
         <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -884,57 +977,87 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
     <div class="hero-glow hero-glow-1"></div>
     <div class="hero-glow hero-glow-2"></div>
     <div class="hero-content container">
-      <div class="hero-badge reveal">@rental_vata</div>
-      <h1 class="hero-title reveal">Makina me Qera</h1>
-      <p class="hero-subtitle reveal">Delivery Tirane &bull; Durres &bull; Airport 24/7</p>
+      <div class="hero-badge reveal">@auto_shkodra_</div>
+      <h1 class="hero-title reveal">Import Automjetesh</h1>
+      <p class="hero-services reveal">
+        <span>Blerje</span><span>&bull;</span>
+        <span>Import</span><span>&bull;</span>
+        <span>Inspektim</span><span>&bull;</span>
+        <span>Garanci</span>
+      </p>
+      <p class="hero-subtitle reveal">Nga Gjermania &amp; Korea Jugut &mdash; drejt Shqiperise</p>
       <p class="hero-contact reveal">
-        Rezervo:
-        <a href="tel:+355697676240">069 767 6240</a>
+        WhatsApp:
+        <a href="https://wa.me/355684001434">068 400 1434</a>
         <span class="hero-contact-sep">/</span>
-        <a href="tel:+355685060002">068 506 0002</a>
+        <a href="tel:+355688149172">068 814 9172</a>
       </p>
       <div class="hero-cta reveal">
-        <a href="#booking" class="btn btn-primary btn-glow">Book Now</a>
-        <a href="#fleet" class="btn btn-outline">Browse Cars</a>
+        <a href="#fleet" class="btn btn-primary btn-glow">Browse Inventory</a>
+        <a href="https://wa.me/355684001434" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp</a>
       </div>
       <div class="hero-stats reveal">
         <div class="stat-item">
           <span class="stat-number" data-target="10">0</span><span class="stat-suffix">+</span>
-          <span class="stat-label">Fleet Vehicles</span>
+          <span class="stat-label">Vehicles Listed</span>
         </div>
         <div class="stat-item">
-          <span class="stat-number" data-target="45300">0</span>
+          <span class="stat-number" data-target="113000">0</span>
           <span class="stat-label">Instagram Followers</span>
         </div>
         <div class="stat-item">
-          <span class="stat-number" data-target="33">0</span>
+          <span class="stat-number" data-target="2217">0</span>
           <span class="stat-label">IG Posts</span>
         </div>
         <div class="stat-item live-counter">
           <span class="stat-number" id="cars-today" data-target="9">0</span>
-          <span class="stat-label">Cars Available Today</span>
+          <span class="stat-label">In Stock Now</span>
         </div>
       </div>
     </div>
-    <a href="#fleet" class="scroll-indicator" aria-label="Scroll down"><i class="fas fa-chevron-down"></i></a>
+    <a href="#gallery" class="scroll-indicator" aria-label="Scroll down"><i class="fas fa-chevron-down"></i></a>
   </section>
 
-  <!-- Fleet / Car Availability -->
+  <!-- Featured Gallery Strip -->
+  <section class="featured-gallery" id="featured-gallery">
+    <div class="featured-gallery-header reveal">
+      <h2>Featured Imports</h2>
+      <a href="#fleet" class="btn btn-outline btn-sm">View All</a>
+    </div>
+    <div class="featured-track-wrap">
+      <div class="featured-track" id="featured-track"></div>
+    </div>
+  </section>
+
+  <!-- Inventory -->
   <section class="section fleet" id="fleet">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-tag">Our Fleet</span>
-        <h2>Our Vehicles</h2>
-        <p>From economy to luxury - delivery across Tirane, Durres & Airport.</p>
+        <span class="section-tag">Inventory</span>
+        <h2>Imported Vehicles</h2>
+        <p>Premium selection from Germany &amp; South Korea — inspected, guaranteed, ready to drive.</p>
       </div>
       <div class="filter-bar reveal" id="filter-bar">
         <button class="filter-btn active" data-filter="all">All</button>
         <button class="filter-btn" data-filter="suv">SUV</button>
         <button class="filter-btn" data-filter="sedan">Sedan</button>
         <button class="filter-btn" data-filter="luxury">Luxury</button>
-        <button class="filter-btn" data-filter="economy">Economy</button>
+        <button class="filter-btn" data-filter="germany">Germany</button>
+        <button class="filter-btn" data-filter="korea">Korea</button>
       </div>
       <div class="cars-grid" id="cars-grid"></div>
+    </div>
+  </section>
+
+  <!-- Gallery (prominent) -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <a href="https://www.instagram.com/auto_shkodra_/" target="_blank" rel="noopener" class="section-tag section-tag-link">@auto_shkodra_</a>
+        <h2>Vehicle Gallery</h2>
+        <p>2,217+ listings on Instagram — tap any photo to view our full feed.</p>
+      </div>
+      <div class="gallery-grid" id="gallery-grid"></div>
     </div>
   </section>
 
@@ -943,15 +1066,15 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
     <div class="container">
       <div class="section-header reveal">
         <span class="section-tag">Instagram Live</span>
-        <h2>Rental Vata on Instagram</h2>
-        <p>Live feed preview — click the screen to open @rental_vata</p>
+        <h2>AUTO SHKODRA on Instagram</h2>
+        <p>Live feed preview — click the screen to open @auto_shkodra_</p>
       </div>
-      <a href="https://www.instagram.com/rental_vata/" target="_blank" rel="noopener" class="ig-tv-frame reveal" aria-label="Open Rental Vata Instagram profile">
+      <a href="https://www.instagram.com/auto_shkodra_/" target="_blank" rel="noopener" class="ig-tv-frame reveal" aria-label="Open AUTO SHKODRA Instagram profile">
         <div class="ig-tv-bezel">
           <div class="ig-tv-topbar">
             <span class="ig-tv-live">Live</span>
-            <span class="ig-tv-handle">@rental_vata</span>
-            <span class="ig-tv-followers">45.3K followers</span>
+            <span class="ig-tv-handle">@auto_shkodra_</span>
+            <span class="ig-tv-followers">113K followers</span>
           </div>
           <div class="ig-tv-screen">
             <div class="ig-tv-track" id="ig-live-feed"></div>
@@ -966,42 +1089,22 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
     </div>
   </section>
 
-  <!-- Booking Form -->
+  <!-- Inquiry Form -->
   <section class="section booking" id="booking">
     <div class="container">
       <div class="booking-wrapper glass-card reveal">
         <div class="booking-info">
-          <span class="section-tag">Reserve</span>
-          <h2>Book Your Ride</h2>
-          <p>Fast booking with delivery in Tirane, Durres or Airport - 24/7.</p>
+          <span class="section-tag">Contact</span>
+          <h2>Request Information</h2>
+          <p>Interested in a vehicle? Send us your details and we'll respond via WhatsApp or phone.</p>
           <div class="booking-summary glass-inner" id="booking-summary">
-            <h4>Booking Summary</h4>
-            <p class="summary-empty">Fill in the form to see your summary.</p>
+            <h4>Inquiry Summary</h4>
+            <p class="summary-empty">Select a vehicle to see details.</p>
           </div>
         </div>
         <form class="booking-form" id="booking-form" novalidate>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="pickup-location">Pickup Location</label>
-              <input type="text" id="pickup-location" name="pickupLocation" value="Tirane, Albania" required>
-            </div>
-            <div class="form-group">
-              <label for="return-location">Return Location</label>
-              <input type="text" id="return-location" name="returnLocation" value="Tirane, Albania" required>
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="pickup-date">Pickup Date</label>
-              <input type="date" id="pickup-date" name="pickupDate" required>
-            </div>
-            <div class="form-group">
-              <label for="return-date">Return Date</label>
-              <input type="date" id="return-date" name="returnDate" required>
-            </div>
-          </div>
           <div class="form-group">
-            <label for="car-select">Select Car</label>
+            <label for="car-select">Select Vehicle</label>
             <select id="car-select" name="carSelect" required>
               <option value="">Choose a vehicle...</option>
             </select>
@@ -1009,18 +1112,22 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
           <div class="form-row">
             <div class="form-group">
               <label for="full-name">Full Name</label>
-              <input type="text" id="full-name" name="fullName" placeholder="John Doe" required>
+              <input type="text" id="full-name" name="fullName" placeholder="Emri juaj" required>
             </div>
             <div class="form-group">
-              <label for="phone">Phone Number</label>
-              <input type="tel" id="phone" name="phone" placeholder="069 767 6240" required>
+              <label for="phone">Phone / WhatsApp</label>
+              <input type="tel" id="phone" name="phone" placeholder="068 400 1434" required>
             </div>
           </div>
           <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="you@email.com" required>
+            <label for="email">Email (optional)</label>
+            <input type="email" id="email" name="email" placeholder="you@email.com">
           </div>
-          <button type="submit" class="btn btn-primary btn-glow btn-full">Submit Booking</button>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <input type="text" id="message" name="message" placeholder="Pyetje per import, pagese, ose inspektim...">
+          </div>
+          <button type="submit" class="btn btn-primary btn-glow btn-full">Send Inquiry</button>
         </form>
       </div>
     </div>
@@ -1031,34 +1138,34 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
     <div class="container">
       <div class="section-header reveal">
         <span class="section-tag">Excellence</span>
-        <h2>Why Choose Rental Vata</h2>
-        <p>Delivery ne Tirane, Durres dhe Aeroport - 24/7.</p>
+        <h2>Why Choose AUTO SHKODRA</h2>
+        <p>Import i besueshem nga Gjermania dhe Korea Jugut — me garanci dhe inspektim te plote.</p>
       </div>
       <div class="features-grid">
         <article class="feature-card glass-card reveal">
-          <div class="feature-icon"><i class="fas fa-truck"></i></div>
-          <h3>Delivery 24/7</h3>
-          <p>Dergese makine ne Tirane, Durres dhe Aeroport - kurdo qe te duhet.</p>
+          <div class="feature-icon"><i class="fas fa-ship"></i></div>
+          <h3>Import i Sigurt</h3>
+          <p>Transport automjetesh nga Gjermania dhe Korea Jugut drejt Shqiperise — me dokumentacion te plote.</p>
         </article>
         <article class="feature-card glass-card reveal">
-          <div class="feature-icon"><i class="fas fa-plane-arrival"></i></div>
-          <h3>Airport Pickup</h3>
-          <p>Makina gati ne aeroportin e Tiranes kur mberrin.</p>
+          <div class="feature-icon"><i class="fas fa-search"></i></div>
+          <h3>Inspektim</h3>
+          <p>Cdo makine inspektohet para blerjes — raport i detajuar per gjendjen e automjetit.</p>
         </article>
         <article class="feature-card glass-card reveal">
-          <div class="feature-icon"><i class="fas fa-car"></i></div>
-          <h3>Wide Fleet</h3>
-          <p>Nga ekonomike te luksoze - makina per cdo nevoje dhe buxhet.</p>
+          <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Garanci</h3>
+          <p>Garanci per cdo blerje — mbeshtetje pas shitjes dhe transparence totale.</p>
+        </article>
+        <article class="feature-card glass-card reveal">
+          <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+          <h3>Blerje &amp; Shitje</h3>
+          <p>Nga ekonomike te luksoze — Audi, BMW, Land Rover, Hyundai, Kia dhe me shume.</p>
         </article>
         <article class="feature-card glass-card reveal">
           <div class="feature-icon"><i class="fas fa-map-marker-alt"></i></div>
-          <h3>Tirane & Durres</h3>
-          <p>Sherbim ne dy qytetet kryesore te Shqiperise.</p>
-        </article>
-        <article class="feature-card glass-card reveal">
-          <div class="feature-icon"><i class="fas fa-bolt"></i></div>
-          <h3>Fast Booking</h3>
-          <p>Rezervo me DM, telefon ose WhatsApp - pergjigje e shpejte.</p>
+          <h3>Zyra ne Shkoder</h3>
+          <p>Ju mirepresim ne zyren tone — kontaktoni ne per vizite ose konsultim.</p>
         </article>
       </div>
     </div>
@@ -1082,16 +1189,6 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
     </div>
   </section>
 
-  <!-- Gallery -->
-  <section class="section gallery" id="gallery">
-    <div class="container">
-      <div class="section-header reveal">
-        <a href="https://www.instagram.com/rental_vata/" target="_blank" rel="noopener" class="section-tag section-tag-link">@rental_vata</a>
-        <h2>Our Gallery</h2>
-      </div>
-      <div class="gallery-grid" id="gallery-grid"></div>
-    </div>
-  </section>
 
   <!-- Footer -->
   <footer class="footer" id="contact">
@@ -1100,38 +1197,39 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="#hero" class="logo">
-            <img src="images/logo.png" alt="Rental Vata" class="logo-img" width="44" height="44">
+            <img src="images/logo.png" alt="AUTO SHKODRA" class="logo-img" width="44" height="44">
             <span class="logo-text">
-              <span class="logo-joy">RENTAL VATA</span>
-              <span class="logo-sub">MAKINA ME QERA</span>
+              <span class="logo-joy">AUTO SHKODRA</span>
+              <span class="logo-sub">IMPORT AUTOMJETESH</span>
             </span>
           </a>
-          <p>Makina me qera - Delivery Tirane, Durres & Airport 24/7.</p>
+          <p>Import automjetesh nga Gjermania dhe Korea Jugut. Blerje, Import, Inspektim, Garanci.</p>
           <div class="social-links">
-            <a href="https://www.instagram.com/rental_vata/" target="_blank" rel="noopener" aria-label="Instagram @rental_vata"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.instagram.com/auto_shkodra_/" target="_blank" rel="noopener" aria-label="Instagram @auto_shkodra_"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/355684001434" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
           </div>
         </div>
         <div class="footer-contact">
           <h4>Contact</h4>
-          <p><i class="fas fa-map-marker-alt"></i> Tirane &bull; Durres &bull; Airport</p>
-          <p><i class="fas fa-phone"></i> <a href="tel:+355697676240">069 767 6240</a></p>
-          <p><i class="fas fa-phone"></i> <a href="tel:+355685060002">068 506 0002</a></p>
-          <p><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/rental_vata/" target="_blank" rel="noopener">@rental_vata</a></p>
-          <p><i class="fas fa-users"></i> 45.3k Instagram followers</p>
+          <p><i class="fas fa-map-marker-alt"></i> <a href="https://maps.google.com/?q=AUTO+SHKODRA+Shkoder+Albania" target="_blank" rel="noopener">Shkoder, Albania</a></p>
+          <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/355684001434">068 400 1434</a></p>
+          <p><i class="fas fa-phone"></i> <a href="tel:+355688149172">068 814 9172</a></p>
+          <p><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/auto_shkodra_/" target="_blank" rel="noopener">@auto_shkodra_</a></p>
+          <p><i class="fas fa-users"></i> 113K Instagram followers</p>
         </div>
         <div class="footer-links">
           <h4>Quick Links</h4>
           <ul>
-            <li><a href="#fleet">Fleet</a></li>
-            <li><a href="#ig-live">Live IG</a></li>
-            <li><a href="#booking">Book Now</a></li>
-            <li><a href="#why-us">Why Us</a></li>
             <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#fleet">Inventory</a></li>
+            <li><a href="#ig-live">Live IG</a></li>
+            <li><a href="#booking">Inquire</a></li>
+            <li><a href="#why-us">Why Us</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 Rental Vata. All rights reserved.</p>
+        <p>&copy; 2026 AUTO SHKODRA. All rights reserved.</p>
       </div>
     </div>
   </footer>
@@ -1141,26 +1239,22 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
     <div class="modal-backdrop" data-close-modal></div>
     <div class="modal-content glass-card">
       <button class="modal-close" data-close-modal aria-label="Close"><i class="fas fa-times"></i></button>
-      <h3>Quick Book</h3>
+      <h3>Quick Inquiry</h3>
       <p id="modal-car-name"></p>
       <form id="modal-form" class="booking-form compact">
-        <div class="form-group">
-          <label>Pickup Date</label>
-          <input type="date" id="modal-pickup" required>
-        </div>
-        <div class="form-group">
-          <label>Return Date</label>
-          <input type="date" id="modal-return" required>
-        </div>
         <div class="form-group">
           <label>Full Name</label>
           <input type="text" id="modal-name" required>
         </div>
         <div class="form-group">
-          <label>Phone</label>
-          <input type="tel" id="modal-phone" placeholder="069 767 6240" required>
+          <label>Phone / WhatsApp</label>
+          <input type="tel" id="modal-phone" placeholder="068 400 1434" required>
         </div>
-        <button type="submit" class="btn btn-primary btn-glow btn-full">Confirm Booking</button>
+        <div class="form-group">
+          <label>Message (optional)</label>
+          <input type="text" id="modal-message" placeholder="Pyetje per kete makine...">
+        </div>
+        <button type="submit" class="btn btn-primary btn-glow btn-full">Send Inquiry</button>
       </form>
     </div>
   </div>
@@ -1169,174 +1263,208 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   <div class="success-popup" id="success-popup" aria-hidden="true">
     <div class="success-content glass-card">
       <div class="success-icon"><i class="fas fa-check"></i></div>
-      <h3>Booking Confirmed!</h3>
-      <p id="success-message">Thank you for choosing Rental Vata.</p>
+      <h3>Inquiry Sent!</h3>
+      <p id="success-message">Thank you for choosing AUTO SHKODRA.</p>
       <button class="btn btn-primary" id="success-close">Done</button>
     </div>
   </div>
 
   <!-- WhatsApp Float -->
-  <a href="https://wa.me/355697676240" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp 069 767 6240">
+  <a href="https://wa.me/355684001434" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp 068 400 1434">
     <i class="fab fa-whatsapp"></i>
   </a>
 
   <script>
 /**
- * Rental Vata - Main JavaScript
- * Premium car rental website functionality
+ * AUTO SHKODRA - Main JavaScript
+ * Luxury car import dealership
  */
 
-/* --- Brand logo on fleet photos --- */
 const BRAND_LOGO = 'images/logo.png';
-const IG_PROFILE = 'https://www.instagram.com/rental_vata/';
+const IG_PROFILE = 'https://www.instagram.com/auto_shkodra_/';
 
-/** Wikimedia Commons — real photos matched to each model */
-function wikiCarImage(fileName) {
-  return `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(fileName)}?width=800`;
+function carThumb(url, width = 600) {
+  if (url.includes('/thumb/')) return url.replace(/\/\d+px-/, `/${width}px-`);
+  return url;
+}
+
+function formatPrice(n) {
+  return n.toLocaleString('en-GB');
+}
+
+function originLabel(origin) {
+  return origin === 'korea' ? 'Korea' : 'Germany';
 }
 
 const CARS_DATA = [
   {
     id: 1,
-    name: 'Skoda Fabia',
-    category: 'economy',
-    transmission: 'Manual',
-    fuel: 'Petrol',
-    seats: 5,
-    price: 22,
+    name: 'Land Rover Discovery Sport',
+    details: 'FULL 2017',
+    category: 'luxury',
+    origin: 'germany',
+    year: 2017,
+    km: 95000,
+    transmission: 'Automatic',
+    fuel: 'Diesel',
+    price: 12500,
     available: true,
-    image: wikiCarImage('2018 Skoda Fabia (NJ MY18.5) 81TSI hatchback (2018-10-01) 01.jpg')
+    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/LAND_ROVER_DISCOVERY_SPORT_China_%283%29.jpg/960px-LAND_ROVER_DISCOVERY_SPORT_China_%283%29.jpg'
   },
   {
     id: 2,
-    name: 'Opel Corsa',
-    category: 'economy',
-    transmission: 'Manual',
-    fuel: 'Petrol',
-    seats: 5,
-    price: 20,
+    name: 'Audi A7 Sportback',
+    details: '3.0 TDI Quattro',
+    category: 'luxury',
+    origin: 'germany',
+    year: 2014,
+    km: 118000,
+    transmission: 'Automatic',
+    fuel: 'Diesel',
+    price: 10700,
     available: true,
-    image: wikiCarImage('Opel Corsa F (2019 - 2022) (52052976136).jpg')
+    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Audi_A7_55_TFSI_quattro%2C_GIMS_2018%2C_Le_Grand-Saconnex_%281X7A1750%29.jpg/960px-Audi_A7_55_TFSI_quattro%2C_GIMS_2018%2C_Le_Grand-Saconnex_%281X7A1750%29.jpg'
   },
   {
     id: 3,
-    name: 'Skoda Octavia',
-    category: 'sedan',
+    name: 'Audi Q5',
+    details: '2.0 Diesel LOOK SQ5',
+    category: 'suv',
+    origin: 'germany',
+    year: 2015,
+    km: 200000,
     transmission: 'Automatic',
     fuel: 'Diesel',
-    seats: 5,
-    price: 32,
+    price: 7990,
     available: true,
-    image: wikiCarImage('2020 Skoda Octavia SE L First Edition TDi Estate 2.0 Front.jpg')
+    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Audi_Q5_BW_1.jpg/960px-Audi_Q5_BW_1.jpg'
   },
   {
     id: 4,
-    name: 'Opel Astra',
-    category: 'sedan',
+    name: 'Audi Q3',
+    details: '2.0 Diesel Automat',
+    category: 'suv',
+    origin: 'germany',
+    year: 2013,
+    km: 175000,
     transmission: 'Automatic',
     fuel: 'Diesel',
-    seats: 5,
-    price: 30,
+    price: 6900,
     available: true,
-    image: wikiCarImage('Opel Astra L Sports Tourer Leonberg 2022 1X7A0421.jpg')
+    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Audi_Q3_F3_DSC_7494.jpg/960px-Audi_Q3_F3_DSC_7494.jpg'
   },
   {
     id: 5,
-    name: 'Volkswagen Polo',
-    category: 'economy',
-    transmission: 'Manual',
-    fuel: 'Petrol',
-    seats: 5,
-    price: 25,
+    name: 'BMW X5 xDrive',
+    details: 'xLine Package',
+    category: 'luxury',
+    origin: 'germany',
+    year: 2018,
+    km: 89000,
+    transmission: 'Automatic',
+    fuel: 'Diesel',
+    price: 18500,
     available: true,
-    image: wikiCarImage('2018 Volkswagen Polo 1.6 MSi Trendline (Brazil, front).jpg')
+    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/BMW_X5_M_%28G05%29_1X7A7047.jpg/960px-BMW_X5_M_%28G05%29_1X7A7047.jpg'
   },
   {
     id: 6,
-    name: 'Opel Mokka',
-    category: 'suv',
+    name: 'Mercedes-Benz E-Class',
+    details: 'E 220 d AMG Line',
+    category: 'luxury',
+    origin: 'germany',
+    year: 2019,
+    km: 72000,
     transmission: 'Automatic',
-    fuel: 'Petrol',
-    seats: 5,
-    price: 38,
+    fuel: 'Diesel',
+    price: 22000,
     available: false,
-    image: wikiCarImage('2021 Opel Mokka-e front view.jpg')
+    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/MERCEDES-BENZ_E_CLASS_LWB_%28V213%29_China.jpg/960px-MERCEDES-BENZ_E_CLASS_LWB_%28V213%29_China.jpg'
   },
   {
     id: 7,
-    name: 'Renault Clio',
-    category: 'economy',
-    transmission: 'Manual',
+    name: 'Hyundai Tucson',
+    details: '1.6 T-GDI N Line',
+    category: 'suv',
+    origin: 'korea',
+    year: 2021,
+    km: 45000,
+    transmission: 'Automatic',
     fuel: 'Petrol',
-    seats: 5,
-    price: 23,
+    price: 16500,
     available: true,
-    image: wikiCarImage('2019 Renault Clio Iconic Front.jpg')
+    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Hyundai_Tucson_%28NX4%29_1X7A0424.jpg/960px-Hyundai_Tucson_%28NX4%29_1X7A0424.jpg'
   },
   {
     id: 8,
-    name: 'Dacia Duster',
+    name: 'Kia Sportage',
+    details: 'GT-Line 1.6 T-GDI',
     category: 'suv',
-    transmission: 'Manual',
-    fuel: 'Diesel',
-    seats: 5,
-    price: 35,
+    origin: 'korea',
+    year: 2022,
+    km: 38000,
+    transmission: 'Automatic',
+    fuel: 'Petrol',
+    price: 14900,
     available: true,
-    image: wikiCarImage('2024 Dacia Duster front.jpg')
+    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Kia_Sportage_%28NQ5%29_1X7A0319.jpg/960px-Kia_Sportage_%28NQ5%29_1X7A0319.jpg'
   },
   {
     id: 9,
-    name: 'Skoda Superb',
+    name: 'Porsche Cayenne',
+    details: '3.0 Diesel',
     category: 'luxury',
+    origin: 'germany',
+    year: 2016,
+    km: 112000,
     transmission: 'Automatic',
     fuel: 'Diesel',
-    seats: 5,
-    price: 45,
+    price: 28500,
     available: true,
-    image: wikiCarImage('2022 Skoda Superb SE L 2.0 TDI (Front).jpg')
+    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Porsche_Cayenne_%28PO536%29_GTS_IMG_3952.jpg/960px-Porsche_Cayenne_%28PO536%29_GTS_IMG_3952.jpg'
   },
   {
     id: 10,
-    name: 'Ford Focus',
+    name: 'Volkswagen Passat',
+    details: '2.0 TDI Highline',
     category: 'sedan',
-    transmission: 'Manual',
-    fuel: 'Petrol',
-    seats: 5,
-    price: 28,
+    origin: 'germany',
+    year: 2018,
+    km: 98000,
+    transmission: 'Automatic',
+    fuel: 'Diesel',
+    price: 8900,
     available: true,
-    image: wikiCarImage('Ford Focus 1.0 EcoBoost (2019) (52100795117).jpg')
+    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/2018_Volkswagen_Passat_GT_au_SIAM_2018.jpg/960px-2018_Volkswagen_Passat_GT_au_SIAM_2018.jpg'
   }
 ];
 
 const TESTIMONIALS = [
   {
-    text: 'Shërbim i shkëlqyer! Makina ishte e pastër dhe gati kur mbërritëm në Tiranë.',
-    author: 'Marco Bianchi',
-    role: 'Business Traveler, Italy',
+    text: 'Bleva Audi Q5 nga AUTO SHKODRA — import i shpejte, dokumentacion i plote dhe makina ne gjendje te shkelqyer.',
+    author: 'Arben Kola',
+    role: 'Klient, Shkoder',
     rating: 5
   },
   {
-    text: 'Best rental in Tirana. Professional team, fair prices, and great cars from economy to luxury.',
-    author: 'Sarah Mitchell',
-    role: 'Tourist, United Kingdom',
+    text: 'Professional import service from Germany. The inspection report was detailed and the price was fair.',
+    author: 'Marco Rossi',
+    role: 'Buyer, Italy',
     rating: 5
   },
   {
-    text: 'Booked via WhatsApp in minutes. Perfect car for our trip around Albania.',
+    text: 'Kia Sportage nga Korea — cilesi e larte dhe garanci. Rekomandoj per cdo blerje automjeti.',
+    author: 'Elena Dervishi',
+    role: 'Kliente, Tirane',
+    rating: 5
+  },
+  {
+    text: '113K followers for a reason — transparent listings, real photos, and fast WhatsApp responses.',
     author: 'Nikola Petrovic',
-    role: 'Local Client, Serbia',
-    rating: 5
-  },
-  {
-    text: '24/7 support saved our trip when we needed a late return. Truly premium service.',
-    author: 'Elena Kostova',
-    role: 'Airport Traveler, Bulgaria',
+    role: 'Buyer, Montenegro',
     rating: 5
   }
 ];
-
-/* Gallery uses the same fleet photos */
-const GALLERY_IMAGES = CARS_DATA.map(c => c.image.replace('width=800', 'width=600'));
 
 /* --- State --- */
 let currentFilter = 'all';
@@ -1359,11 +1487,11 @@ function init() {
   initModal();
   initTestimonials();
   initGallery();
+  initFeaturedGallery();
   initScrollReveal();
   initCounters();
   initLiveCarsCounter();
   initIgLive();
-  setMinDates();
 }
 
 /* --- Page Loader --- */
@@ -1391,14 +1519,14 @@ function initNavbar() {
 function initTheme() {
   const toggle = document.getElementById('theme-toggle');
   const html = document.documentElement;
-  const saved = localStorage.getItem('rental-vata-theme') || 'dark';
+  const saved = localStorage.getItem('auto-shkodra-theme') || 'dark';
   html.setAttribute('data-theme', saved);
   updateThemeIcon(saved);
 
   toggle?.addEventListener('click', () => {
     const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     html.setAttribute('data-theme', next);
-    localStorage.setItem('rental-vata-theme', next);
+    localStorage.setItem('auto-shkodra-theme', next);
     updateThemeIcon(next);
   });
 }
@@ -1436,23 +1564,26 @@ function renderCars(cars) {
   grid.innerHTML = cars.map((car, i) => `
     <article class="car-card ${car.available ? '' : 'unavailable'}" style="animation-delay:${i * 0.08}s" data-id="${car.id}">
       <div class="car-image-wrap">
-        <img class="car-photo" src="${car.image}" alt="${car.name}" loading="lazy">
+        <img class="car-photo" src="${car.image}" alt="${car.name}" loading="lazy" referrerpolicy="no-referrer">
         <img class="car-card-logo" src="${BRAND_LOGO}" alt="" width="36" height="36">
+        <span class="car-origin">${originLabel(car.origin)}</span>
         <span class="car-badge ${car.available ? 'available' : 'unavailable'}">
-          ${car.available ? 'Available' : 'Booked'}
+          ${car.available ? 'In Stock' : 'Reserved'}
         </span>
       </div>
       <div class="car-body">
         <h3 class="car-name">${car.name}</h3>
+        ${car.details ? `<p style="font-size:0.8rem;color:var(--text-muted);margin:-0.5rem 0 0.75rem;">${car.details}</p>` : ''}
         <div class="car-specs">
+          <span><i class="fas fa-calendar"></i> ${car.year}</span>
+          <span><i class="fas fa-road"></i> ${formatPrice(car.km)} km</span>
           <span><i class="fas fa-cog"></i> ${car.transmission}</span>
           <span><i class="fas fa-gas-pump"></i> ${car.fuel}</span>
-          <span><i class="fas fa-users"></i> ${car.seats} Seats</span>
         </div>
         <div class="car-footer">
-          <div class="car-price">EUR ${car.price}<small>/day</small></div>
+          <div class="car-price">&euro;${formatPrice(car.price)}</div>
           <button class="btn btn-primary" data-book-car="${car.id}" ${!car.available ? 'disabled' : ''}>
-            Book Now
+            Inquire
           </button>
         </div>
       </div>
@@ -1476,7 +1607,7 @@ function initFilters() {
       currentFilter = btn.dataset.filter;
       const filtered = currentFilter === 'all'
         ? CARS_DATA
-        : CARS_DATA.filter(c => c.category === currentFilter);
+        : CARS_DATA.filter(c => c.category === currentFilter || c.origin === currentFilter);
       renderCars(filtered);
     });
   });
@@ -1487,10 +1618,11 @@ function populateCarSelect() {
   const select = document.getElementById('car-select');
   if (!select) return;
 
-  CARS_DATA.filter(c => c.available).forEach(car => {
+  CARS_DATA.forEach(car => {
     const opt = document.createElement('option');
     opt.value = car.id;
-    opt.textContent = `${car.name} - EUR ${car.price}/day`;
+    opt.textContent = `${car.name} — €${formatPrice(car.price)}${car.available ? '' : ' (Reserved)'}`;
+    if (!car.available) opt.disabled = true;
     select.appendChild(opt);
   });
 
@@ -1500,7 +1632,7 @@ function populateCarSelect() {
 /* --- Booking Form & Validation --- */
 function initBookingForm() {
   const form = document.getElementById('booking-form');
-  const fields = ['pickup-location', 'return-location', 'pickup-date', 'return-date', 'car-select', 'full-name', 'phone', 'email'];
+  const fields = ['car-select', 'full-name', 'phone', 'email', 'message'];
 
   fields.forEach(id => {
     document.getElementById(id)?.addEventListener('input', updateBookingSummary);
@@ -1512,13 +1644,10 @@ function initBookingForm() {
     if (!validateForm(form)) return;
 
     const car = CARS_DATA.find(c => c.id === parseInt(form.carSelect.value, 10));
-    const days = getRentalDays(form.pickupDate.value, form.returnDate.value);
     showSuccessPopup(
-      `Your ${car?.name || 'vehicle'} is reserved for ${days} day(s). We'll contact you shortly at ${form.email.value}.`
+      `Your inquiry for ${car?.name || 'the vehicle'} has been received. We'll contact you at ${form.phone.value} shortly.`
     );
     form.reset();
-    document.getElementById('pickup-location').value = 'Tirane, Albania';
-    document.getElementById('return-location').value = 'Tirane, Albania';
     updateBookingSummary();
   });
 }
@@ -1526,14 +1655,10 @@ function initBookingForm() {
 function validateForm(form) {
   let valid = true;
   const rules = {
-    pickupLocation: { required: true, min: 3 },
-    returnLocation: { required: true, min: 3 },
-    pickupDate: { required: true, type: 'date' },
-    returnDate: { required: true, type: 'date', after: 'pickupDate' },
     carSelect: { required: true },
     fullName: { required: true, min: 2 },
     phone: { required: true, pattern: /^[\d\s+()-]{8,}$/ },
-    email: { required: true, type: 'email' }
+    email: { required: false, type: 'email' }
   };
 
   clearErrors(form);
@@ -1546,18 +1671,8 @@ function validateForm(form) {
 
     if (rule.required && !value) error = 'This field is required.';
     else if (rule.min && value.length < rule.min) error = `Minimum ${rule.min} characters.`;
-    else if (rule.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) error = 'Enter a valid email.';
+    else if (rule.type === 'email' && value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) error = 'Enter a valid email.';
     else if (rule.pattern && !rule.pattern.test(value)) error = 'Enter a valid phone number.';
-    else if (rule.type === 'date' && value) {
-      const today = new Date();
-      today.setHours(0, 0, 0, 0);
-      if (new Date(value) < today) error = 'Date cannot be in the past.';
-    }
-    else if (rule.after && form.elements[rule.after]?.value) {
-      if (new Date(value) <= new Date(form.elements[rule.after].value)) {
-        error = 'Return date must be after pickup date.';
-      }
-    }
 
     if (error) {
       valid = false;
@@ -1586,50 +1701,27 @@ function updateBookingSummary() {
   const summary = document.getElementById('booking-summary');
   if (!summary) return;
 
-  const pickup = document.getElementById('pickup-location')?.value;
-  const ret = document.getElementById('return-location')?.value;
-  const pickupDate = document.getElementById('pickup-date')?.value;
-  const returnDate = document.getElementById('return-date')?.value;
   const carId = document.getElementById('car-select')?.value;
   const name = document.getElementById('full-name')?.value;
+  const phone = document.getElementById('phone')?.value;
 
-  if (!pickupDate || !returnDate || !carId) {
-    summary.innerHTML = '<h4>Booking Summary</h4><p class="summary-empty">Fill in the form to see your summary.</p>';
+  if (!carId) {
+    summary.innerHTML = '<h4>Inquiry Summary</h4><p class="summary-empty">Select a vehicle to see details.</p>';
     return;
   }
 
   const car = CARS_DATA.find(c => c.id === parseInt(carId, 10));
-  const days = getRentalDays(pickupDate, returnDate);
-  const total = car ? car.price * days : 0;
 
   summary.innerHTML = `
-    <h4>Booking Summary</h4>
+    <h4>Inquiry Summary</h4>
     <div class="summary-row"><span>Vehicle</span><span>${car?.name || '-'}</span></div>
-    <div class="summary-row"><span>Pickup</span><span>${pickup || '-'}</span></div>
-    <div class="summary-row"><span>Return</span><span>${ret || '-'}</span></div>
-    <div class="summary-row"><span>Dates</span><span>${formatDate(pickupDate)} â†’ ${formatDate(returnDate)}</span></div>
-    <div class="summary-row"><span>Duration</span><span>${days} day(s)</span></div>
-    ${name ? `<div class="summary-row"><span>Guest</span><span>${name}</span></div>` : ''}
-    <div class="summary-row summary-total"><span>Estimated Total</span><span>EUR ${total}</span></div>
+    <div class="summary-row"><span>Year</span><span>${car?.year || '-'}</span></div>
+    <div class="summary-row"><span>Mileage</span><span>${car ? formatPrice(car.km) + ' km' : '-'}</span></div>
+    <div class="summary-row"><span>Origin</span><span>${car ? originLabel(car.origin) : '-'}</span></div>
+    ${name ? `<div class="summary-row"><span>Name</span><span>${name}</span></div>` : ''}
+    ${phone ? `<div class="summary-row"><span>Phone</span><span>${phone}</span></div>` : ''}
+    <div class="summary-row summary-total"><span>Listed Price</span><span>&euro;${car ? formatPrice(car.price) : '0'}</span></div>
   `;
-}
-
-function getRentalDays(start, end) {
-  const diff = new Date(end) - new Date(start);
-  const days = Math.ceil(diff / (1000 * 60 * 60 * 24));
-  return days > 0 ? days : 1;
-}
-
-function formatDate(str) {
-  return new Date(str).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
-}
-
-function setMinDates() {
-  const today = new Date().toISOString().split('T')[0];
-  ['pickup-date', 'return-date', 'modal-pickup', 'modal-return'].forEach(id => {
-    const el = document.getElementById(id);
-    if (el) el.min = today;
-  });
 }
 
 /* --- Booking Modal --- */
@@ -1642,23 +1734,16 @@ function initModal() {
     e.preventDefault();
     const name = document.getElementById('modal-name');
     const phone = document.getElementById('modal-phone');
-    const pickup = document.getElementById('modal-pickup');
-    const ret = document.getElementById('modal-return');
 
-    if (!name?.value.trim() || !phone?.value.trim() || !pickup?.value || !ret?.value) {
-      alert('Please fill in all fields.');
-      return;
-    }
-    if (new Date(ret.value) <= new Date(pickup.value)) {
-      alert('Return date must be after pickup date.');
+    if (!name?.value.trim() || !phone?.value.trim()) {
+      alert('Please fill in all required fields.');
       return;
     }
 
     const car = CARS_DATA.find(c => c.id === selectedModalCar);
-    const days = getRentalDays(pickup.value, ret.value);
     closeBookingModal();
     showSuccessPopup(
-      `Your ${car?.name} is reserved for ${days} day(s). We'll call you at ${phone.value} to confirm.`
+      `Your inquiry for ${car?.name || 'the vehicle'} has been sent. We'll call you at ${phone.value} shortly.`
     );
     e.target.reset();
   });
@@ -1671,7 +1756,7 @@ function initModal() {
 function openBookingModal(carId) {
   selectedModalCar = carId;
   const car = CARS_DATA.find(c => c.id === carId);
-  document.getElementById('modal-car-name').textContent = car ? `${car.name} - EUR ${car.price}/day` : '';
+  document.getElementById('modal-car-name').textContent = car ? `${car.name} — €${formatPrice(car.price)}` : '';
   document.getElementById('booking-modal')?.classList.add('open');
   document.body.style.overflow = 'hidden';
 
@@ -1741,13 +1826,42 @@ function initGallery() {
   const grid = document.getElementById('gallery-grid');
   if (!grid) return;
 
-  grid.innerHTML = CARS_DATA.map((car) => `
-    <a class="gallery-item" href="${IG_PROFILE}" target="_blank" rel="noopener" aria-label="View ${car.name} on Instagram">
-      <img src="${car.image.replace('width=800', 'width=600')}" alt="${car.name}" loading="lazy">
+  grid.innerHTML = CARS_DATA.map((car, i) => `
+    <a class="gallery-item ${i < 2 ? 'featured' : ''}" href="${IG_PROFILE}" target="_blank" rel="noopener" aria-label="View ${car.name} on Instagram">
+      <img src="${carThumb(car.image, 600)}" alt="${car.name}" loading="lazy" referrerpolicy="no-referrer">
       <img class="gallery-logo" src="${BRAND_LOGO}" alt="" width="28" height="28">
+      <div class="gallery-caption">
+        <strong>${car.name}</strong>
+        <span>&euro;${formatPrice(car.price)}</span>
+      </div>
       <div class="gallery-overlay"><i class="fab fa-instagram"></i></div>
     </a>
   `).join('');
+}
+
+function initFeaturedGallery() {
+  const track = document.getElementById('featured-track');
+  if (!track) return;
+
+  const featured = CARS_DATA.slice(0, 6);
+  track.innerHTML = featured.map(car => `
+    <article class="featured-card" data-book-car="${car.id}" role="button" tabindex="0" aria-label="Inquire about ${car.name}">
+      <img src="${carThumb(car.image, 500)}" alt="${car.name}" loading="lazy" referrerpolicy="no-referrer">
+      <div class="featured-card-info">
+        <h3>${car.name}</h3>
+        <div class="featured-price">&euro;${formatPrice(car.price)}</div>
+        <div class="featured-meta">${car.year} &bull; ${formatPrice(car.km)} km &bull; ${originLabel(car.origin)}</div>
+      </div>
+    </article>
+  `).join('');
+
+  track.querySelectorAll('.featured-card').forEach(card => {
+    const open = () => openBookingModal(parseInt(card.dataset.bookCar, 10));
+    card.addEventListener('click', open);
+    card.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+    });
+  });
 }
 
 /* --- Instagram Live TV --- */
@@ -1757,8 +1871,8 @@ function initIgLive() {
 
   const posts = CARS_DATA.map((car) => `
     <article class="ig-tv-post">
-      <img src="${car.image.replace('width=800', 'width=500')}" alt="${car.name}" loading="lazy">
-      <span class="ig-tv-post-cap">${car.name}</span>
+      <img src="${carThumb(car.image, 500)}" alt="${car.name}" loading="lazy" referrerpolicy="no-referrer">
+      <span class="ig-tv-post-cap">${car.name} &mdash; &euro;${formatPrice(car.price)}</span>
     </article>
   `).join('');
 
